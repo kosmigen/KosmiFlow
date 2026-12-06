@@ -1,6 +1,12 @@
 # Compiled class file
 *.class
 
+# Maven build output
+target/
+
+# macOS
+.DS_Store
+
 # Log file
 *.log
 
