@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run KosmiFlow",
+            "request": "launch",
+            "mainClass": "com.kosmigen.kosmiflow.KosmiFlowApplication",
+            "projectName": "kosmigen-admin"
+        }
+    ]
+}
