@@ -13,4 +13,24 @@
 
     <artifactId>kosmigen-quartz</artifactId>
     <description>Scheduled jobs</description>
+
+    <dependencies>
+        <!-- Quartz 定时任务 -->
+        <dependency>
+            <groupId>org.quartz-scheduler</groupId>
+            <artifactId>quartz</artifactId>
+            <exclusions>
+                <exclusion>
+                    <groupId>com.mchange</groupId>
+                    <artifactId>c3p0</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+
+        <!-- 通用模块 -->
+        <dependency>
+            <groupId>com.kosmigen</groupId>
+            <artifactId>kosmigen-common</artifactId>
+        </dependency>
+    </dependencies>
 </project>

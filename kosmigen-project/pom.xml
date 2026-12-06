@@ -13,4 +13,24 @@
 
     <artifactId>kosmigen-project</artifactId>
     <description>Project and task management</description>
+
+    <dependencies>
+        <!-- 通用模块 -->
+        <dependency>
+            <groupId>com.kosmigen</groupId>
+            <artifactId>kosmigen-common</artifactId>
+        </dependency>
+
+        <!-- OA 对接模块 -->
+        <dependency>
+            <groupId>com.kosmigen</groupId>
+            <artifactId>kosmigen-oa</artifactId>
+        </dependency>
+
+        <!-- 工作流模块 -->
+        <dependency>
+            <groupId>com.kosmigen</groupId>
+            <artifactId>kosmigen-workflow</artifactId>
+        </dependency>
+    </dependencies>
 </project>

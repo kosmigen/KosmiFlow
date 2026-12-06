@@ -13,4 +13,12 @@
 
     <artifactId>kosmigen-system</artifactId>
     <description>System administration, identity, and permissions</description>
+
+    <dependencies>
+        <!-- 通用模块 -->
+        <dependency>
+            <groupId>com.kosmigen</groupId>
+            <artifactId>kosmigen-common</artifactId>
+        </dependency>
+    </dependencies>
 </project>

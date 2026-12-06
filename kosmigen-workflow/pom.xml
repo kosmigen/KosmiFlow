@@ -13,4 +13,28 @@
 
     <artifactId>kosmigen-workflow</artifactId>
     <description>Process definitions and approvals</description>
+
+    <dependencies>
+        <!-- Flowable 流程引擎 -->
+        <dependency>
+            <groupId>org.flowable</groupId>
+            <artifactId>flowable-spring-boot-starter-process</artifactId>
+        </dependency>
+
+        <!-- 内部模块 -->
+        <dependency>
+            <groupId>com.kosmigen</groupId>
+            <artifactId>kosmigen-common</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.kosmigen</groupId>
+            <artifactId>kosmigen-oa</artifactId>
+        </dependency>
+
+        <!-- Aviator 表达式引擎 -->
+        <dependency>
+            <groupId>com.googlecode.aviator</groupId>
+            <artifactId>aviator</artifactId>
+        </dependency>
+    </dependencies>
 </project>
