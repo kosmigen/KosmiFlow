@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: KosmiFlow
+  config:
+    import:
+      - classpath:kosmigen-common.yml
+      - classpath:kosmigen-framework.yml
+      - classpath:kosmigen-system.yml
+      - classpath:kosmigen-project.yml
+      - classpath:kosmigen-workflow.yml
+      - classpath:kosmigen-oa.yml
+      - classpath:kosmigen-quartz.yml
+      - classpath:kosmigen-generator.yml
