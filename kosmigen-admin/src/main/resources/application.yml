@@ -1,6 +1,13 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
 spring:
   application:
     name: KosmiFlow
+  profiles:
+    active: local
   config:
     import:
       - classpath:kosmigen-common.yml
@@ -11,3 +18,22 @@ spring:
       - classpath:kosmigen-oa.yml
       - classpath:kosmigen-quartz.yml
       - classpath:kosmigen-generator.yml
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 200MB
+
+mybatis-plus:
+  type-aliases-package: com.kosmigen.kosmiflow.**.domain
+  mapper-locations: classpath*:mapper/**/*Mapper.xml
+
+pagehelper:
+  helperDialect: mysql
+  supportMethodsArguments: true
+  params: count=countSql
+
+flowable:
+  async-executor-activate: false
+  database-schema-update: true
+  idm:
+    enabled: false
