@@ -13,7 +13,7 @@
 
  Date: 05/03/2024 14:39:47
 */
-CREATE DATABASE  `kosmiflow` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+CREATE DATABASE IF NOT EXISTS `kosmiflow` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 
 SET NAMES utf8mb4;
 SET FOREIGN_KEY_CHECKS = 0;
@@ -2247,6 +2247,7 @@ COMMIT;
 -- ----------------------------
 -- Table structure for kosmiflow_materials_approval_set
 -- ----------------------------
+DROP TABLE IF EXISTS `kosmiflow_materials_approval_set`;
 CREATE TABLE `kosmiflow_materials_approval_set` (
                                                 `id` varchar(32) NOT NULL,
                                                 `type` varchar(32) DEFAULT NULL,
@@ -2259,7 +2260,7 @@ CREATE TABLE `kosmiflow_materials_approval_set` (
                                                 `updated_time` datetime DEFAULT NULL,
                                                 `extra_id` varchar(32) DEFAULT NULL,
                                                 PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci
+) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci;
 
 
 SET FOREIGN_KEY_CHECKS = 1;
