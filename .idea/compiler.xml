@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="kosmigen-common" />
+        <module name="kosmigen-framework" />
+        <module name="kosmigen-workflow" />
+        <module name="kosmigen-quartz" />
+        <module name="kosmigen-system" />
+        <module name="kosmigen-generator" />
+        <module name="kosmigen-oa" />
+        <module name="kosmigen-admin" />
+        <module name="kosmigen-project" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="kosmigen-admin" options="-parameters" />
+      <module name="kosmigen-common" options="-parameters" />
+      <module name="kosmigen-framework" options="-parameters" />
+      <module name="kosmigen-generator" options="-parameters" />
+      <module name="kosmigen-oa" options="-parameters" />
+      <module name="kosmigen-project" options="-parameters" />
+      <module name="kosmigen-quartz" options="-parameters" />
+      <module name="kosmigen-system" options="-parameters" />
+      <module name="kosmigen-workflow" options="-parameters" />
+    </option>
+  </component>
+</project>
