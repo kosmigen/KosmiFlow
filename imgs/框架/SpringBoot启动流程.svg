@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 463.551 1016.1999999999998" width="463.551" height="1016.1999999999998" style="--bg:#FFFFFF;--fg:#1E293B;--line:#64748B;--muted:#475569;--surface:#F8FAFC;--border:#CBD5E1;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="S" data-to="P1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="231.7755,76.9 231.7755,124.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P1" data-to="R1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="231.7755,212.5 231.7755,260.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R1" data-to="R2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="231.7755,297.40000000000003 231.7755,345.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R2" data-to="R3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="231.7755,382.3 231.7755,430.30000000000007" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R3" data-to="R4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="231.7755,484.1000000000001 231.7755,532.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R4" data-to="R5" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="231.7755,569 231.7755,617" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R5" data-to="R6" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="231.7755,670.8 231.7755,718.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R6" data-to="R7" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="231.7755,772.5999999999999 231.7755,820.5999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R7" data-to="R8" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="231.7755,874.3999999999999 231.7755,922.3999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="S" data-label="SpringApplication.run(App.class, args)" data-shape="stadium">
+  <rect x="96.316" y="40" width="270.919" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="231.7755" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">SpringApplication.run(App.class, args)</text>
+</g>
+<g class="node" data-id="P1" data-label="第一幕：new SpringApplication()
+1. 推断应用类型 (Servlet / Reactive / None)
+2. 加载 Initializer 与 Listener
+3. 定位 main 主类" data-shape="rectangle">
+  <rect x="86.31250000000003" y="124.9" width="290.92599999999993" height="87.60000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="231.7755" y="168.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="231.7755" dy="-20.8">第一幕：new SpringApplication()</tspan><tspan x="231.7755" dy="16.900000000000002">1. 推断应用类型 (Servlet / Reactive / None)</tspan><tspan x="231.7755" dy="16.900000000000002">2. 加载 Initializer 与 Listener</tspan><tspan x="231.7755" dy="16.900000000000002">3. 定位 main 主类</tspan></text>
+</g>
+<g class="node" data-id="R1" data-label="1. 启动 StopWatch 计时器 &amp; RunListeners" data-shape="rectangle">
+  <rect x="89.27650000000003" y="260.5" width="284.99799999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="231.7755" y="278.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">1. 启动 StopWatch 计时器 &amp; RunListeners</text>
+</g>
+<g class="node" data-id="R2" data-label="2. 发布 ApplicationStartingEvent" data-shape="rectangle">
+  <rect x="115.95250000000001" y="345.40000000000003" width="231.64599999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="231.7755" y="363.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">2. 发布 ApplicationStartingEvent</text>
+</g>
+<g class="node" data-id="R3" data-label="3. prepareEnvironment()
+加载命令行、系统变量、YAML 并合并成 Environment" data-shape="rectangle">
+  <rect x="41.48200000000003" y="430.30000000000007" width="380.58699999999993" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="231.7755" y="457.20000000000005" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="231.7755" dy="-3.9000000000000012">3. prepareEnvironment()</tspan><tspan x="231.7755" dy="16.900000000000002">加载命令行、系统变量、YAML 并合并成 Environment</tspan></text>
+</g>
+<g class="node" data-id="R4" data-label="4. 打印 Banner" data-shape="rectangle">
+  <rect x="166.3405" y="532.1" width="130.87" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="231.7755" y="550.5500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">4. 打印 Banner</text>
+</g>
+<g class="node" data-id="R5" data-label="5. createApplicationContext()
+按应用类型反射创建空的 IoC 容器" data-shape="rectangle">
+  <rect x="102.61450000000002" y="617" width="258.32199999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="231.7755" y="643.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="231.7755" dy="-3.9000000000000012">5. createApplicationContext()</tspan><tspan x="231.7755" dy="16.900000000000002">按应用类型反射创建空的 IoC 容器</tspan></text>
+</g>
+<g class="node" data-id="R6" data-label="6. prepareContext()
+执行 Initializer，注册主配置类图纸" data-shape="rectangle">
+  <rect x="101.50300000000001" y="718.8" width="260.54499999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="231.7755" y="745.6999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="231.7755" dy="-3.9000000000000012">6. prepareContext()</tspan><tspan x="231.7755" dy="16.900000000000002">执行 Initializer，注册主配置类图纸</tspan></text>
+</g>
+<g class="node" data-id="R7" data-label="7. refreshContext() —— 核心！
+调用 Spring 容器 refresh() 造 Bean、织 AOP、起 Tomcat" data-shape="rectangle">
+  <rect x="40" y="820.5999999999999" width="383.551" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="231.7755" y="847.4999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="231.7755" dy="-3.9000000000000012">7. refreshContext() —— 核心！</tspan><tspan x="231.7755" dy="16.900000000000002">调用 Spring 容器 refresh() 造 Bean、织 AOP、起 Tomcat</tspan></text>
+</g>
+<g class="node" data-id="R8" data-label="8. 执行 ApplicationRunner / CommandLineRunner
+发布 ApplicationReadyEvent（服务就绪）" data-shape="rectangle">
+  <rect x="65.93500000000003" y="922.3999999999999" width="331.6809999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="231.7755" y="949.2999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="231.7755" dy="-3.9000000000000012">8. 执行 ApplicationRunner / CommandLineRunner</tspan><tspan x="231.7755" dy="16.900000000000002">发布 ApplicationReadyEvent（服务就绪）</tspan></text>
+</g>
+</svg>
